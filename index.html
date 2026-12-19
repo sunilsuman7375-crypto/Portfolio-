@@ -1,1 +1,264 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunil Suman | Cinematic Video Editor</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: #080808;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+::selection {
+  background: #d4af37;
+  color: #000;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 6%;
+  border-bottom: 1px solid #222;
+}
+.logo {
+  color: #d4af37;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  margin-left: 15px;
+}
+.hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  background: radial-gradient(ellipse, #302617, #080808 65%);
+}
+.hero > * {
+  animation: reveal 1.8s ease both;
+}
+.tag {
+  color: #d4af37;
+  letter-spacing: 6px;
+  font-size: 11px;
+  margin-bottom: 25px;
+}
+h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 12vw, 140px);
+  font-weight: 400;
+  letter-spacing: -3px;
+}
+.gold {
+  color: #d4af37;
+}
+.hero p {
+  color: #aaa;
+  margin: 25px 0;
+  line-height: 1.8;
+}
+.btn {
+  display: inline-block;
+  padding: 16px 30px;
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  text-decoration: none;
+  letter-spacing: 3px;
+  font-size: 12px;
+  transition: 0.4s;
+}
+.btn:hover {
+  background: #d4af37;
+  color: black;
+}
+section {
+  padding: 90px 7%;
+}
+h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 6vw, 60px);
+  font-weight: normal;
+  margin-bottom: 35px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.project {
+  min-height: 350px;
+  background: linear-gradient(145deg, #222, #0b0b0b);
+  border: 1px solid #333;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 25px;
+  transition: 0.5s;
+}
+.project:hover {
+  border-color: #d4af37;
+  transform: translateY(-8px);
+}
+.project span {
+  color: #d4af37;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+.project p {
+  color: #888;
+  margin-top: 10px;
+  font-size: 13px;
+}
+.about {
+  background: #101010;
+}
+.about p {
+  max-width: 750px;
+  line-height: 2;
+  color: #aaa;
+  font-size: 17px;
+}
+.contact {
+  text-align: center;
+}
+.contact .btn {
+  margin: 10px;
+}
+footer {
+  text-align: center;
+  border-top: 1px solid #222;
+  padding: 30px;
+  color: #777;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+    filter: blur(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">SS.</div>
+  <div>
+    <a href="#work">WORK</a>
+    <a href="#about">ABOUT</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="tag">INDEPENDENT VIDEO EDITOR</div>
+
+  <h1>Sunil <span class="gold">Suman.</span></h1>
+
+  <p>I don't just edit videos.<br>
+  I turn moments into cinematic experiences.</p>
+
+  <a class="btn" href="#work">EXPLORE MY WORK</a>
+</header>
+
+<section id="work">
+  <div class="tag">THE PORTFOLIO</div>
+  <h2>Selected <span class="gold">Works.</span></h2>
+
+  <div class="grid">
+    <div class="project">
+      <span>01 / CINEMATIC</span>
+      <h3>Cinematic Edits</h3>
+      <p>Showreel coming soon</p>
+    </div>
+
+    <div class="project">
+      <span>02 / COMMERCIAL</span>
+      <h3>Brand Commercials</h3>
+      <p>Projects coming soon</p>
+    </div>
+
+    <div class="project">
+      <span>03 / SOCIAL MEDIA</span>
+      <h3>Instagram Reels</h3>
+      <p>Projects coming soon</p>
+    </div>
+
+    <div class="project">
+      <span>04 / MOTION</span>
+      <h3>Motion Graphics</h3>
+      <p>Projects coming soon</p>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="tag">BEHIND THE EDIT</div>
+  <h2>Every frame <span class="gold">matters.</span></h2>
+
+  <p>
+    I'm Sunil Suman, a video editor passionate about
+    cinematic storytelling, creative visuals and
+    impactful content. My goal is to transform raw
+    footage into memorable visual experiences.
+  </p>
+</section>
+
+<section class="contact" id="contact">
+  <div class="tag">AVAILABLE FOR PROJECTS</div>
+  <h2>Let's create <span class="gold">something.</span></h2>
+
+  <a class="btn" href="https://wa.me/917023315546">
+    WHATSAPP
+  </a>
+
+  <a class="btn" href="https://www.instagram.com/sunilsuman_1/">
+    INSTAGRAM
+  </a>
+
+  <a class="btn" href="mailto:sunilsuman7375@gmail.com">
+    EMAIL ME
+  </a>
+</section>
+
+<footer>
+  © 2026 SUNIL SUMAN | VIDEO EDITOR
+</footer>
+
+</body>
+</html>
